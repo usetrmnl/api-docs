@@ -88,6 +88,8 @@ Mirroring a TRMNL you already own, for example on an iPad, needs no license.
 | Waveshare 7.5" B/W/R/Y `waveshare_7_5_bwry` | 800x480 | 2 | [TRMNL firmware](https://github.com/usetrmnl/trmnl-firmware) | Build and flash (see [Build from scratch](#build-from-scratch)) |
 | Xteink X3 `xteink_x3` | 792x528 | 4 | TRMNL firmware | [Flash from your browser](https://trmnl.com/flash) |
 | Xteink X4 `xteink_x4` | 800x480 | 4 | TRMNL firmware | [Flash from your browser](https://trmnl.com/flash) |
+| Zectrix Note 4 `zectrix_note4` | 400x300 | 2 | [See wizard](https://trmnl.com/byod) |  |
+| Zectrix Note 4C `zectrix_note4c` | 400x300 | 2 | [See wizard](https://trmnl.com/byod) |  |
 
 Exact resolutions and color palettes for every device model are at [trmnl.com/api/models](https://trmnl.com/api/models).
 
