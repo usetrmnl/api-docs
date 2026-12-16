@@ -81,6 +81,7 @@ Mirroring a TRMNL you already own, for example on an iPad, needs no license.
 | TCL NxtPaper 14 `tcl_nxtpaper_14` | 2400x1600 | 16,777,216 | [See wizard](https://trmnl.com/byod) |  |
 | Tidbyt `tidbyt` | 64x32 | 16,777,216 | [See wizard](https://trmnl.com/byod) |  |
 | Vestaboard `vestaboard` | 22x6 | 16,777,216 | [See wizard](https://trmnl.com/byod) |  |
+| Vestaboard Note `vestaboard_note` | 15x3 | 16,777,216 | [See wizard](https://trmnl.com/byod) |  |
 | Waveshare 4.26" (2-bit) `waveshare_4_26` | 800x480 | 4 | [TRMNL firmware](https://github.com/usetrmnl/trmnl-firmware) | Build and flash (see [Build from scratch](#build-from-scratch)) |
 | Waveshare 5.83" (Steam Machine) `waveshare_5_8_bw` | 648x480 | 4 | [TRMNL firmware](https://github.com/usetrmnl/trmnl-firmware) | Build and flash (see [Build from scratch](#build-from-scratch)) |
 | Waveshare 7.5" B/W `waveshare_7_5_bw` | 800x480 | 2 | [TRMNL firmware](https://github.com/usetrmnl/trmnl-firmware) | Build and flash (see [Build from scratch](#build-from-scratch)) |
