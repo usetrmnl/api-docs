@@ -28,7 +28,7 @@ When considering how to build your own e-ink dashboard, it is our opinion that..
 
 Options 1, 3, and 4 are available to all customers for no extra charge.
 
-Option 2 requires a one-time [BYOD license](https://shop.trmnl.com/products/byod) to cover your compute time on our servers, since we don't make any revenue on a device sale. Not sure yet? Start a [14-day free trial](https://trmnl.com/byod-trial) -- a refundable $1 hold keeps out spam.
+Option 2 requires a one-time [BYOD license](https://shop.trmnl.com/products/byod) to cover your compute time on our servers, since we don't make any revenue on a device sale.
 
 ### Next steps
 
