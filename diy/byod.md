@@ -10,8 +10,8 @@ Not sure your hardware fits? Pick it in the wizard at [trmnl.com/byod](https://t
 
 ### How it works
 
-1. [Buy a BYOD license](https://shop.trmnl.com/products/byod) (one-time, one per device) or start a [14-day free trial](https://trmnl.com/byod-trial)
-2. Create a BYOD device: [https://trmnl.com/claim-a-device](https://trmnl.com/claim-a-device) (trial accounts get one automatically)
+1. [Buy a BYOD license](https://shop.trmnl.com/products/byod) (one-time, one per device)
+2. Create a BYOD device: [https://trmnl.com/claim-a-device](https://trmnl.com/claim-a-device)
 3. Visit your [device settings page](https://trmnl.com/devices/current/edit) to select your [Device Model](https://help.trmnl.com/en/articles/11547008-device-models) and then, under the [Developer Perks](https://trmnl.com/devices/current/developer/edit) section set your device's MAC address
 4. Connect your hardware (see [Supported hardware](#supported-hardware)):
    * **TRMNL firmware** (ESP32 boards) needs nothing else. The device sends its MAC address to our server and receives its API key.
