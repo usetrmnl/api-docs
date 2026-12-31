@@ -14,7 +14,7 @@ Learn how to build Private Plugins [here](https://help.trmnl.com/en/articles/951
 
 _Request volume_
 
-You may send data to TRMNL's server up to 12x per hour. [TRMNL+](https://help.trmnl.com/en/articles/11861887-trmnl-faq) subscribers may send up to 30x payloads per hour. Webhooks sent at a faster pace will receive a `429` rate limit response. To temporarily increase your rate limit during development, enable "Debug Logs" on your plugin settings page -- this unlocks the TRMNL+ limit for 24 hours.
+You may send data to TRMNL's server up to 12x per hour. [TRMNL+](https://help.trmnl.com/en/articles/11861887-trmnl-faq) subscribers may send up to 30x payloads per hour. Webhooks sent at a faster pace will receive a `429` rate limit response. The limit resets one hour after the first request in that hour. Refused requests do not extend it. To temporarily increase your rate limit during development, enable "Debug Logs" on your plugin settings page -- this unlocks the TRMNL+ limit for 24 hours.
 
 _Request size_
 
